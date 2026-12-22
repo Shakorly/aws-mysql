@@ -11,7 +11,6 @@ Payment and savings app. Users are worldwide.
 - Cards: a payment provider handles card details; we never store card numbers
 
 ## Open questions
-- Which payment provider?
 - RTO and RPO if a whole AWS region fails?
 - Data and traffic, now and in a year?
 - Which countries launch first, and in which currencies?
@@ -33,3 +32,6 @@ Payment and savings app. Users are worldwide.
 - Recovery within 3 hours
 - At most 5 minutes of data lost
 - To be proven by a timed recovery drill before launch
+
+## Payment providers
+- Moniepoint and Adyen (assumed: Moniepoint for Nigeria, Adyen for UK and international)

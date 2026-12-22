@@ -14,7 +14,6 @@ Payment and savings app. Users are worldwide.
 - Which payment provider?
 - RTO and RPO if a whole AWS region fails?
 - Data and traffic, now and in a year?
-- What other sensitive data is stored (names, IDs, bank details)?
 - Which countries launch first, and in which currencies?
 - Which licences and data protection laws apply?
 - Monthly budget?
@@ -23,3 +22,7 @@ Payment and savings app. Users are worldwide.
 - Launch: 1 million users
 - 12 months: above 5 million users
 - Payments per user per day: not yet known
+## Sensitive data
+- Full customer identity verification (KYC) data, as required by the CBN: personal details, ID numbers, scanned documents and photos
+- UK customers: equivalent identity checks, to be defined
+- Card numbers are never stored (payment provider handles them)

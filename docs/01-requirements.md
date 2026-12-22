@@ -16,7 +16,6 @@ Payment and savings app. Users are worldwide.
 - Data and traffic, now and in a year?
 - Which countries launch first, and in which currencies?
 - Which licences and data protection laws apply?
-- Monthly budget?
 
 ## Scale
 - Launch: 1 million users
@@ -26,3 +25,6 @@ Payment and savings app. Users are worldwide.
 - Full customer identity verification (KYC) data, as required by the CBN: personal details, ID numbers, scanned documents and photos
 - UK customers: equivalent identity checks, to be defined
 - Card numbers are never stored (payment provider handles them)
+
+## Budget
+- Infrastructure: USD 3,000 to 4,000 per month maximum

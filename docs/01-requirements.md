@@ -28,3 +28,8 @@ Payment and savings app. Users are worldwide.
 
 ## Budget
 - Infrastructure: USD 3,000 to 4,000 per month maximum
+
+## Region failure targets
+- Recovery within 3 hours
+- At most 5 minutes of data lost
+- To be proven by a timed recovery drill before launch
